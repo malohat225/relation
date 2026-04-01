@@ -10,7 +10,7 @@ $sql = "SELECT students.name, class.class_name, student_password.password, subje
 
 $result = mysqli_query($conn, $sql);
 
-echo "<h2>Full Student Info</h2>";
+echo "<h2>Students list</h2>";
 
 echo "<table border='1' cellpadding='10'>";
 echo "<tr>
